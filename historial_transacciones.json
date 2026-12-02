@@ -1,0 +1,70 @@
+[
+    {
+        "monto": 150.0,
+        "estatus": "Aprobada"
+    },
+    {
+        "monto": 250.0,
+        "estatus": "Aprobada"
+    },
+    {
+        "monto": 350.0,
+        "estatus": "Aprobada"
+    },
+    {
+        "monto": 500.0,
+        "estatus": "Aprobada"
+    },
+    {
+        "monto": 2000.0,
+        "estatus": "Rechazada"
+    },
+    {
+        "monto": 1500.0,
+        "estatus": "Rechazada"
+    },
+    {
+        "monto": 900.0,
+        "estatus": "Rechazada"
+    },
+    {
+        "monto": 500.0,
+        "estatus": "Aprobada"
+    },
+    {
+        "monto": 700.0,
+        "estatus": "Rechazada"
+    },
+    {
+        "monto": 600.0,
+        "estatus": "Aprobada"
+    },
+    {
+        "monto": 650.0,
+        "estatus": "Aprobada"
+    },
+    {
+        "monto": 700.0,
+        "estatus": "Aprobada"
+    },
+    {
+        "monto": 750.0,
+        "estatus": "Aprobada"
+    },
+    {
+        "monto": 800.0,
+        "estatus": "Aprobada"
+    },
+    {
+        "monto": 900.0,
+        "estatus": "Rechazada"
+    },
+    {
+        "monto": 850.0,
+        "estatus": "Aprobada"
+    },
+    {
+        "monto": 899.0,
+        "estatus": "Aprobada"
+    }
+]

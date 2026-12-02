@@ -1,0 +1,7 @@
+numpy
+Pillow
+wordcloud
+beautifulsoup4
+requests
+pyautogui
+selenium
